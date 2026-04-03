@@ -1,4 +1,4 @@
-FROM openjdk:27-ea-jdk
+FROM openjdk:21-ea-2-jdk
 
 LABEL MAINTAINER Dr.Rao
 
